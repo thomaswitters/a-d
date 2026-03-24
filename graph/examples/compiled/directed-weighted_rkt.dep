@@ -1,0 +1,1 @@
+("8.18" ta6nt ("c4838b5823e39958aa63f9626fcf26e017ab03a7" . "4583ecee30ed928bbc6056b2441ea4a1d64c8f79") (collects #"a-d" #"graph" #"weighted" #"config.rkt") (collects #"r7rs" #"base.rkt") (collects #"r7rs" #"lang" #"reader.rkt") (collects #"r7rs" #"main.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt") (collects #"wxme" #"read.rkt"))
